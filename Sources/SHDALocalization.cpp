@@ -21,8 +21,6 @@
 #else
 #include <string.h>
 #endif
-
-namespace {
 #include "SHDAQuietLog.h"
 
 namespace {
