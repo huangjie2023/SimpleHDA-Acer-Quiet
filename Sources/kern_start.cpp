@@ -28,6 +28,7 @@
 #include "SHDALocalization.hpp"
 #include "SHDAOptions.hpp"
 #include "SHDAALC.hpp"
+#include "SHDAQuietLog.h"
 #include "SHDAAudio.hpp"
 extern bool ADDPR(startSuccess);
 extern "C" {
