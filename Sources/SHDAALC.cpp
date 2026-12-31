@@ -14,6 +14,7 @@
 #include <libkern/c++/OSArray.h>
 #include <libkern/c++/OSDictionary.h>
 #include <libkern/c++/OSUnserialize.h>
+#include "SHDAQuietLog.h"
 
 namespace {
 OSDictionary *configuration;
