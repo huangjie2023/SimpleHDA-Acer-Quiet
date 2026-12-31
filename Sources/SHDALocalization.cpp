@@ -23,6 +23,9 @@
 #endif
 
 namespace {
+#include "SHDAQuietLog.h"
+
+namespace {
 const shda::Localization *selected;
 bool equivalent(const char *a, const char *b) {
     while (*a && *b) {
