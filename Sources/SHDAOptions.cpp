@@ -12,6 +12,7 @@
 #include <libkern/c++/OSData.h>
 #include <libkern/c++/OSNumber.h>
 #include <pexpert/pexpert.h>
+#include "SHDAQuietLog.h"
 
 namespace {
 shda::Backend backend;
